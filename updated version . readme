@@ -1,0 +1,22 @@
+# 📊 Marks Analyzer
+
+A beginner-friendly Python marks analysis project that calculates totals, averages, pass/fail counts, pass percentage, high/low scores, and grade bands. ✨
+
+## 🚀 Features
+
+- 🛡️ **Empty Input Guard:** Safely handles empty lists without division errors.
+- ✅ **Pass & Fail Counts:** Separates scores into `>= 50` (pass) and `< 50` (fail).
+- 🧮 **Totals & Averages:** Calculates total marks and rounded averages (2 decimal places).
+- 📈 **Pass Percentage:** Computes pass rate rounded to 2 decimal places.
+- 🏆 **High & Low Scores:** Tracks the highest and lowest marks in the dataset.
+- 🎓 **Grade Bands:** Classifies average scores into **A** (`>= 85`), **B** (`>= 50`), and **C** (`< 50`).
+
+## 🧪 Tested Edge Cases
+
+- 📭 Empty input (`[]`) — exits cleanly with a missing-marks message.
+- 🎯 Boundary marks (`[50, 50, 50]`) — verified total, average, high/low, 100% pass rate, and B grade.
+- ⚖️ Mixed marks (`[67, 89, 12, 50]`) — verified high/low tracking and 75% pass rate.
+# 📊 Marks Analyzer
+
+
+
